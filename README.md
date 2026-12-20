@@ -65,6 +65,7 @@ In 2026, the synergy between **Local LLMs** (Ollama, Llama 3.1, Mistral) and **L
 | :--- | :--- | :--- | :--- |
 | **[AIRI](https://airi.ai/)** | Free / Open-Source | Unlimited (Local-first) | AI companion platform with strong Live2D integration and local-first capabilities. |
 | **[Local AI Chatbot Studio](https://localaistudio.com/)** | $4.99 (One-time) | 3 Models (Free version) | Desktop tool for building animated AI characters with Live2D support and local LLM backends. |
+| [ReMynd](https://remyndai.com) | Freemium | Freemium | Local photographic memory for your Mac and your AI agents. |
 
 ---
 
